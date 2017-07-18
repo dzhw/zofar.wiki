@@ -7,7 +7,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 
 |style="text-align:right"| 1      || 21.7 - 3.8.2015  || Variablenmanagement (anlegen & suchen) || Entwickler: 20, Domänenexperte: 5   ||style="text-align:right"| 28 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+1%22 0]
-|-
+|
 
 }
 
