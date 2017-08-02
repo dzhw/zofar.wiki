@@ -7,7 +7,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 1      || 18.7 - 01.08.2017  || Welcome to Scrum || Entwickler: 13, Tester: ?   ||style="text-align:right"| 93 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/1 ~55]
 |-
-|style="text-align:right"| 2      || 02.8 - 11.08.2017  || Welcome to Scrum || Entwickler: 12, Tester: ?   ||style="text-align:right"| 93 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/1 0]
+|style="text-align:right"| 2      || 02.8 - 11.08.2017  || Before the Farewell || Entwickler: 12, Tester: ?   ||style="text-align:right"| 86 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/2 0]
 |-
 |}
 
