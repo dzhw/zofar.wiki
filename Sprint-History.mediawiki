@@ -15,3 +15,24 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hieraus resultierenden Aufgaben sind zusätzlich beschrieben.
 
 == Sprint 1 ==
+
+@ALL: müssen uns auf ein Implement einigen 
+-> auf Presentation - continuous integration: New Plugin (für Später: New Virtual Machine)
+
+@DEV: Assignments setzen
+
+@ALL: Prios beachten
+
+@Tester: Kommentare teilw. unklar -> Bug oder Feature Request?
+-> New Issue for discussions
+
+@Andrea/Viktor: Mehr mit GitHub gefassen
+
+@ALL: D-Day = Erfolg!
+
+@DEV: real time dokumentieren
+
+@DEV: Referenzlink zur Testbefragung bei Umstellung des Status auf "Dev"
+
+== Sprint 2 ==
+
