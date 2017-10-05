@@ -38,7 +38,7 @@ Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hier
 
 == Sprint 2 ==
 
-died in serverfire
+died in a serverfire
 
 == Sprint 3 ==
 
