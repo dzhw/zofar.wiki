@@ -1,4 +1,4 @@
-## General rules for using the Zofar Issues.
+**General rules for using the Zofar Issues.**
 
 
 ***
