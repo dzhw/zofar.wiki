@@ -7,6 +7,7 @@ This Wiki contains documentation for developers of zofar.
 * [[Sprint History]]
 * [[Refinement]]
 * [[Definition of Done]]
+* [[Issue Rules]]
 
 
 
