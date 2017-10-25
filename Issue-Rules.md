@@ -11,7 +11,7 @@ The letter needs to be in angular brackets. Counting up from captial letter A to
 
 **2.** Bugs need to be differentiated better.
  * Before Bugs go back to DEV a checkable List will be created
- * Last Tester has to asign Kim
+ * Last Tester has to assign Kim
 
 ***
 
@@ -19,7 +19,7 @@ The letter needs to be in angular brackets. Counting up from captial letter A to
 
 ***
 
-**4.** everyone is responsible to unasign themselves from an issue after finishing a task
+**4.** everyone is responsible to unassign themselves from an issue after finishing a task
 
 ***
 
