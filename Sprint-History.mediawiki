@@ -44,3 +44,17 @@ died in a serverfire
 
 == Sprint 3 ==
 
+@ALL: Sprintzeit reicht aktuell nicht aus, muss vorerst auf 3 Wochen erhöht werden.
+
+@TesterTeam: Testing verbessern
+
+@ALL: Issues zZ etwas unübersichtlich bei Bugs, Bugzilla Model wäre aktuell einfacher ( Konsens dass es sich bessern wird )
+
+@DEV: Zeit besser einschätzen
+
+@Viktor: Status der Issues immer aktuell halten
+
+@ALL: neue Regeln für die Issues funktionieren gut
+
+== Sprint 4 ==
+
