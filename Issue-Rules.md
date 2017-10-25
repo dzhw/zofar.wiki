@@ -1,6 +1,7 @@
-# General rules for using the Zofar Issues.
+## General rules for using the Zofar Issues.
 
 
+***
 
 1. a reported bug has to get reference letter at the beginning of the comment. 
 The letter needs to be in angular brackets. Counting up from captial letter A to Z, if all letters are used doubles will be used.
