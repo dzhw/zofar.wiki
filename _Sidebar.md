@@ -5,3 +5,4 @@
 * [[Sprint History]]
 * [[Refinement]]
 * [[Definition of Done]]
+* [[Issue Rules]]
