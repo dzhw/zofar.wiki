@@ -17,6 +17,8 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 6      || 02.11 - 24.01.2018  || New Year old Stuff || Entwickler: 17, Tester: ?   ||style="text-align:right"| ~60 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/6 ~50]
 |-
+|style="text-align:right"| 7      || 24.01 - 13.02.2018  || Large Hadron Collider || Entwickler: 18, Tester: ?   ||style="text-align:right"| 62 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/7 0]
+|-
 |}
 
 = Sprint Retrospektiven =
