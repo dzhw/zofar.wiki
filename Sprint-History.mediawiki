@@ -15,6 +15,8 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 5      || 14.11 - 05./21.12.2017  || Let The Robots Work || Entwickler: 6 + 13, Tester: ?   ||style="text-align:right"| 48 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/5 0]
 |-
+|style="text-align:right"| 6      || 02.11 - 24.01.2018  || New Year old Stuff || Entwickler: 17, Tester: ?   ||style="text-align:right"| ? ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/6 0]
+|-
 |}
 
 = Sprint Retrospektiven =
