@@ -13,9 +13,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 4      || 24.10 - 14.11.2017  || Operation Wipe Out || Entwickler: 16.5, Tester: ?   ||style="text-align:right"| 106 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/4 ~98]
 |-
-|style="text-align:right"| 5      || 14.11 - 05./21.12.2017  || Let The Robots Work || Entwickler: 6 + 13, Tester: ?   ||style="text-align:right"| 48 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/5 ~40]
+|style="text-align:right"| 5      || 14.11 - 05./21.12.2017  || Let The Robots Work || Entwickler: 6 + 13, Tester: ?   ||style="text-align:right"| ~48 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/5 ~40]
 |-
-|style="text-align:right"| 6      || 02.11 - 24.01.2018  || New Year old Stuff || Entwickler: 17, Tester: ?   ||style="text-align:right"| ? ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/6 0]
+|style="text-align:right"| 6      || 02.11 - 24.01.2018  || New Year old Stuff || Entwickler: 17, Tester: ?   ||style="text-align:right"| ~60 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/6 ~50]
 |-
 |}
 
@@ -77,6 +77,7 @@ Christian: Praktikum zu gering eingeplant
 @ALL: Sprint musste erweitert werden.
 
 == Sprint 6 ==
+
 
 
 == Sprint 7 ==
