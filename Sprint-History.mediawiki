@@ -87,7 +87,9 @@ Christian: Praktikum zu gering eingeplant
 == Sprint 7 ==
 
 @ALL: Super gelaufen!
+
 @Viktor: Lob für GitHub use.
+
 @Christian: mehr Github!
 
 == Sprint 8 ==
