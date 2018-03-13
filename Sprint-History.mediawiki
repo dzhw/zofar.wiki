@@ -21,7 +21,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 8      || 13.02 - 06.03.2018  || Street Musician || Entwickler: 13, Tester: ?   ||style="text-align:right"| 86 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/8 ~25]
 |-
-|style="text-align:right"| 9      || 13.03 - 03.04.2018  || 37 || Entwickler: 13, Tester: ?   ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/9 0]
+|style="text-align:right"| 9      || 13.03 - 03.04.2018  || Das Leben ist Bunt und Granatenstark || Entwickler: 13, Tester: ?   ||style="text-align:right"| 37 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/9 0]
 |-
 |}
 
