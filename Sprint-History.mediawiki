@@ -19,7 +19,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 7      || 24.01 - 13.02.2018  || Large Hadron Collider || Entwickler: 18, Tester: ?   ||style="text-align:right"| 158 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/7 ~152]
 |-
-|style="text-align:right"| 8      || 13.02 - 06.03.2018  || Street Musician || Entwickler: 13, Tester: ?   ||style="text-align:right"| 86 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/8 0]
+|style="text-align:right"| 8      || 13.02 - 06.03.2018  || Street Musician || Entwickler: 13, Tester: ?   ||style="text-align:right"| 86 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/8 ~25]
+|-
+|style="text-align:right"| 9      || 13.03 - 03.04.2018  || 37 || Entwickler: 13, Tester: ?   ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/9 0]
 |-
 |}
 
@@ -97,3 +99,17 @@ Christian: Praktikum zu gering eingeplant
 @Christian: mehr Github!
 
 == Sprint 8 ==
+
+@ALL: Abwesenheit von Kim hat die generellen Störungen nicht verringert / z.B. durch Projekte
+
+@ALL: Weniger stören. Besser planen (Kim für Planung anstehende Projektevents vorbereiten).
+
+@Kim: Termine in den Kalender rechtzeitig einstellen. (Planing / Reminder / etc.)
+
+== Sprint 9 ==
+
+
+
+== Sprint 10 ==
+
+
