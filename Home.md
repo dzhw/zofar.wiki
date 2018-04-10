@@ -8,6 +8,7 @@ This Wiki contains documentation for developers of zofar.
 * [[Refinement]]
 * [[Definition of Done]]
 * [[Issue Rules]]
+* [[Notes]]
 
 
 
