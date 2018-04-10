@@ -6,3 +6,4 @@
 * [[Refinement]]
 * [[Definition of Done]]
 * [[Issue Rules]]
+* [[Notes]]
