@@ -21,7 +21,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 8      || 13.02 - 06.03.2018  || Street Musician || Entwickler: 13, Tester: ?   ||style="text-align:right"| 86 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/8 ~25]
 |-
-|style="text-align:right"| 9      || 13.03 - 03.04.2018  || Das Leben ist Bunt und Granatenstark || Entwickler: 13, Tester: ?   ||style="text-align:right"| 37 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/9 0]
+|style="text-align:right"| 9      || 13.03 - 03.04.2018  || Das Leben ist Bunt und Granatenstark || Entwickler: 13, Tester: ?   ||style="text-align:right"| 37 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/9 ~25]
+|-
+|style="text-align:right"| 10      || 10.04 - 02.05.2018  || DLiBuG vol.2 || Entwickler: 10, Tester: ?   ||style="text-align:right"| 32 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/10 0]
 |-
 |}
 
@@ -111,5 +113,16 @@ Christian: Praktikum zu gering eingeplant
 
 
 == Sprint 10 ==
+
+@All: Sprint nach einem Tag im Einer.
+@ALL2: Neue Anforderungen die von aussen in den Sprint rein getragen werden müssen besser integriert werden.
+       -> Ist es Sinnvoll alle Anforderungen direkt mitzunehmen?
+
+@ALL: Closed Door Days einführen - einfach ma die Tür zu.
+
+@Entw.: Reviews vorbereiten -> Zeigen!
+
+
+== Sprint 11 ==
 
 
