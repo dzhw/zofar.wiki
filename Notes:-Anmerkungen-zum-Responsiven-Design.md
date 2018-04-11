@@ -1,18 +1,18 @@
-**Vorschläge vom PerSe-Team und Konstanz**
+**Suggestions from PerSe and Konstanz**
 
-1) Balken zwischen den Radiobuttons entfernen
+1) delete line between radiobuttons
 
-2) Hinweispfeil, wenn Texte unterhalb des Bildschirmrandes stehen (Scrollaufforderung)
+2)  hint (arrow) in case of text below the screen (scrollingrequest)
 
-3) Carousel: Ziffern optisch anpassen, wenn Items schon bearbeitet sind, dabei
-* Die Ausgangslage verdeutlichen
-* die Introduction mit Hinweis versehen ("Bitte beantworten Sie die folgenden 11 Items")
-* (Fortschrittsbalken)
+3) Carousel: visual adaption of numerics for finished items
+* illustrate point of origin
+* add note to introduction ("Please answer the following 11 items")
+* (progressbar)
 * autocomplete
 
-4) "weiter" und "logout"-Buttons an anderen Stellen? (logout z.B. oben rechts, wie in Emails)
+4) "weiter" and "logout"-buttons in different positions? (logout top right -> Emails)
 
-5) Schon in Anschreiben den Hinweis geben, dass die Befragung besser auf einem PC als auf einem mobilen Endgerät durchgeführt wird
+5) Note in covering letter to better complete the survey on PC than on mobilephone 
 
 **Kalendarium**
 
