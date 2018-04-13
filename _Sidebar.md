@@ -6,4 +6,4 @@
 * [[Refinement]]
 * [[Definition of Done]]
 * [[Issue Rules]]
-* [[Notes]]
+* [[Notes: Anmerkungen zum Responsiven Design]]
