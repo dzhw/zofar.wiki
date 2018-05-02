@@ -25,6 +25,8 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 10      || 10.04 - 02.05.2018  || DLiBuG vol.2 || Entwickler: 10, Tester: ?   ||style="text-align:right"| 32 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/10 0]
 |-
+|style="text-align:right"| 11      || 02.05 - 29.05.2018  || Operation Flutschfinger || Entwickler: 19, Tester: ?   ||style="text-align:right"| 24 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/10 0]
+|-
 |}
 
 = Sprint Retrospektiven =
@@ -124,5 +126,8 @@ Christian: Praktikum zu gering eingeplant
 
 
 == Sprint 11 ==
+
+
+== Sprint 12 ==
 
 
