@@ -127,7 +127,17 @@ Christian: Praktikum zu gering eingeplant
 
 == Sprint 11 ==
 
+@ALL: Closed Door hat gut funktioniert.
+
+@Kim: Wieder besser testen / Auf-& Übersicht haben
+
+@DEV: Zeitaufwände bei neuen Komponenten höher ansetzen
+
+@Hund: Gegenstände zwischen den Büros transportieren
 
 == Sprint 12 ==
+
+
+== Sprint 13 ==
 
 
