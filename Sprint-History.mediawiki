@@ -25,7 +25,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 10      || 10.04 - 02.05.2018  || DLiBuG vol.2 || Entwickler: 10, Tester: ?   ||style="text-align:right"| 32 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/10 ~28]
 |-
-|style="text-align:right"| 11      || 02.05 - 29.05.2018  || Operation Flutschfinger || Entwickler: 19, Tester: ?   ||style="text-align:right"| 24 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/10 0]
+|style="text-align:right"| 11      || 02.05 - 29.05.2018  || Operation Flutschfinger || Entwickler: 19, Tester: ?   ||style="text-align:right"| 24 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/11 ~16]
+|-
+|style="text-align:right"| 12      || 30.05 - 19.06.2018  || Smiley auf Diät || Entwickler: 18, Tester: ?   ||style="text-align:right"| 28 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/12 0]
 |-
 |}
 
@@ -137,6 +139,16 @@ Christian: Praktikum zu gering eingeplant
 
 == Sprint 12 ==
 
+@ALL: lief schon wieder bescheiden -> Gründe u.a.:
+
+@DEV: Lasttest & Export haben gestört
+-> Automatisierungen
+
+@ALL: Externe Verbindlichkeiten zwangen zu Unterbrechungen
+
+@ALL: GitHub funktioniert gut.
+
+@Hund: Transportfähigkeiten verbessert - Prozesse fehlen noch :)
 
 == Sprint 13 ==
 
