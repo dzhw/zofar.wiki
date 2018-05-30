@@ -119,6 +119,7 @@ Christian: Praktikum zu gering eingeplant
 == Sprint 10 ==
 
 @All: Sprint nach einem Tag im Einer.
+
 @ALL2: Neue Anforderungen die von aussen in den Sprint rein getragen werden müssen besser integriert werden.
        -> Ist es Sinnvoll alle Anforderungen direkt mitzunehmen?
 
@@ -142,7 +143,8 @@ Christian: Praktikum zu gering eingeplant
 @ALL: lief schon wieder bescheiden -> Gründe u.a.:
 
 @DEV: Lasttest & Export haben gestört
--> Automatisierungen
+
+       -> Automatisierungen
 
 @ALL: Externe Verbindlichkeiten zwangen zu Unterbrechungen
 
