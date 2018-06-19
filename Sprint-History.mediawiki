@@ -27,7 +27,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 11      || 02.05 - 29.05.2018  || Operation Flutschfinger || Entwickler: 19, Tester: ?   ||style="text-align:right"| 24 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/11 ~16]
 |-
-|style="text-align:right"| 12      || 30.05 - 19.06.2018  || Smiley auf Diät || Entwickler: 18, Tester: ?   ||style="text-align:right"| 28 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/12 0]
+|style="text-align:right"| 12      || 30.05 - 19.06.2018  || Smiley auf Diät || Entwickler: 18, Tester: ?   ||style="text-align:right"| 28 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/12 ~17]
+|-
+|style="text-align:right"| 13      || 20.06 - 10.07.2018  || Sommer Loch Challenge || Entwickler: 15, Tester: ?   ||style="text-align:right"| 26 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/13 0]
 |-
 |}
 
@@ -114,10 +116,6 @@ Christian: Praktikum zu gering eingeplant
 
 == Sprint 9 ==
 
-
-
-== Sprint 10 ==
-
 @All: Sprint nach einem Tag im Einer.
 
 @ALL2: Neue Anforderungen die von aussen in den Sprint rein getragen werden müssen besser integriert werden.
@@ -127,8 +125,7 @@ Christian: Praktikum zu gering eingeplant
 
 @Entw.: Reviews vorbereiten -> Zeigen!
 
-
-== Sprint 11 ==
+== Sprint 10 ==
 
 @ALL: Closed Door hat gut funktioniert.
 
@@ -138,7 +135,8 @@ Christian: Praktikum zu gering eingeplant
 
 @Hund: Gegenstände zwischen den Büros transportieren
 
-== Sprint 12 ==
+
+== Sprint 11 ==
 
 @ALL: lief schon wieder bescheiden -> Gründe u.a.:
 
@@ -151,6 +149,10 @@ Christian: Praktikum zu gering eingeplant
 @ALL: GitHub funktioniert gut.
 
 @Hund: Transportfähigkeiten verbessert - Prozesse fehlen noch :)
+
+== Sprint 12 ==
+
+
 
 == Sprint 13 ==
 
