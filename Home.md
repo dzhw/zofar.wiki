@@ -9,6 +9,7 @@ This Wiki contains documentation for developers of zofar.
 * [[Definition of Done]]
 * [[Issue Rules]]
 * [[Notes: Anmerkungen zum Responsiven Design]]
+* [[Zofar - Wiki]]
 
 
 
