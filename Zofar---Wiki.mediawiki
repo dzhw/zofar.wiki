@@ -12,6 +12,8 @@ Allgemeine Infos zu Zofar und dem responsiven Design.
 
 == Abwärtskompabilität ==
 
+tba
 
 == HTML5 Usage/Usability ==
 
+tba
