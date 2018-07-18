@@ -9,3 +9,7 @@ Allgemeine Infos zu Zofar und dem responsiven Design.
 - 768-991 Pixel
 - 992-1199 Pixel
 - ab 1200 Pixel
+
+== Abwärtskompabilität ==
+
+
