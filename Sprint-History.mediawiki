@@ -35,6 +35,8 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 15      || 01.08 - 31.07.2018  || Spring Breakers || Entwickler: n.a., Tester: ?   ||style="text-align:right"| n.a. ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/15 0]
 |-
+|style="text-align:right"| 18      || 01.11 - 22.11.2018  || united we rock || Entwickler: 20, Tester: ~2   ||style="text-align:right"| n.a. ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/18 ~21]
+|-
 |}
 
 = Sprint Retrospektiven =
