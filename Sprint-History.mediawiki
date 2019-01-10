@@ -39,7 +39,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 19      || 22.11 - 06.12.2018  || headless generation || Entwickler: xx, Tester: XX   ||style="text-align:right"| 68 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/19 ~55]
 |-
-|style="text-align:right"| 20      || 06.12.2018 - 09.01.2019  || Zofar, por sklavigi ilin ĉiujn || Entwickler: xx, Tester: XX   ||style="text-align:right"| 142 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/19 60]
+|style="text-align:right"| 20      || 06.12.2018 - 09.01.2019  || Zofar, por sklavigi ilin ĉiujn || Entwickler: 24, Tester: 15   ||style="text-align:right"| 142 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/20 60]
 |-
 |}
 
