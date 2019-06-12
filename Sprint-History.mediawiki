@@ -41,6 +41,8 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 20      || 06.12.2018 - 09.01.2019  || Zofar, por sklavigi ilin ĉiujn || Entwickler: 24, Tester: 15   ||style="text-align:right"| 142 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/20 60]
 |-
+|style="text-align:right"| 23      || 06.12.2018 - 09.01.2019  || Welcome to the jungle || Entwickler: 37,5, Tester: 0   ||style="text-align:right"| 72 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/23 ]
+|-
 |}
 
 = Sprint Retrospektiven =
