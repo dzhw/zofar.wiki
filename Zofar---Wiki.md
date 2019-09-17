@@ -1,8 +1,8 @@
-== Wiki zu Zofar ==
+# Wiki zu Zofar
 
 Allgemeine Infos zu Zofar und dem responsiven Design.
 
-== Breakpoints ==
+## Breakpoints
 
 * 0-575 Pixel
 * 576-767 Pixel
@@ -10,11 +10,11 @@ Allgemeine Infos zu Zofar und dem responsiven Design.
 * 992-1199 Pixel
 * ab 1200 Pixel
 
-== Abwärtskompabilität ==
+## Abwärtskompabilität
 
 tba
 
-== HTML5 Usage/Usability ==
+## HTML5 Usage/Usability
 
 tba
 
