@@ -57,6 +57,8 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 30      || 13.02.2020 - 04.03.2020  || Klumpi wächst || Homies: 68 ||style="text-align:right"| 178 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/30 ?]
 |-
+|style="text-align:right"| 31      || 05.03.2020 - 26.03.2020  || Yes, we can! Can we? || Homies: 59 ||style="text-align:right"| 185 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/31 ?]
+|-
 |}
 
 = Sprint Retrospektiven =
