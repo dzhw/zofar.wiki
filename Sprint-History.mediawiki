@@ -59,7 +59,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 31      || 05.03.2020 - 26.03.2020  || Yes, we can! Can we? || Homies: 59 ||style="text-align:right"| 185 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/31 ?]
 |-
-|style="text-align:right"| 32      || 02.06.2021 - 15.06.2021  || Bildschirmsexy || Homies:  ||style="text-align:right"| 27 ||style="text-align:right" | [https://github.com/dzhw/zofar/milestone/32 ?]
+|style="text-align:right"| 32      || 02.06.2021 - 15.06.2021  || [https://github.com/dzhw/zofar/milestone/32 Bildschirmsexy] || Homies:  ||style="text-align:right"| 27 ||style="text-align:right" | 
+|-
+|style="text-align:right"| 33      || 21.06.2021 - 05.07.2021  || [https://github.com/dzhw/zofar/milestone/33 CSS Katastrophenschutz] || Homies:  ||style="text-align:right"| 35 ||style="text-align:right" | 
 |-
 |}
 
