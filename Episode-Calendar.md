@@ -23,3 +23,9 @@ v_startyear | flüchtige Hilfsvariable für das Startjahr einer Episode
 v_endmonth | flüchtige Hilfsvariable für den Endmonat einer Episode
 v_endyear | flüchtige Hilfsvariable für das Endjahr einer Episode
 
+
+
+
+## Zofar Functions for Episode Calendar
+
+### isEpisodesComplete
