@@ -1,13 +1,110 @@
 # JSON-Objekt
 ## JSON-Array
 
-(siehe auch: [json.org](https://www.json.org/json-en.html)
+(siehe auch: [json.org](https://www.json.org/json-en.html))
 
-Das JSON-Array ist der zentrale Speichercontainer der Episodendaten. Er besteht  aus den einzelnen Objekten der Episoden und deren Eigenschaften, wie id,  Name, Typ, Beginn, Ende, Status sowie den zusätzlich erfragten  Episodendetails
+Das JSON-Array ist der zentrale Speichercontainer der Episodendaten. Das Array ist dabei ein String, also eine bloße Zeichenkette, in der eine Liste von JSON-Objekten abgebildet wird. Das Array/die Liste wird von eckigen Klammern eingerahmt:
+
+`[Objekt1, Objekt2, Objekt3, ...]`
+
+Ein leeres Array besteht aus lediglich zwei eckigen Klammern:
+
+`[]`
 
 ## einzelnes JSON-Objekt / Episoden-Objekt
 
-Für jede  erstellte Episode wird ein JSON-Objekt erstellt, welches im Rahmen des Episodeninstrumentes (bestehend aus dem Kalendarium und den Detailfragen) ergänzt und verändert wird.
+Innerhalb des JSON-Arrays finden wir einzelne Einträge, welche wiederum bloße Zeichenketten sind. Diese Einträge werden jeweils von geschweiften Klammern eingrahmt:
+
+`{hier ist ein einzelnes JSON-Objekt}`
+
+Für jede erstellte Episode wird ein solches JSON-Objekt erstellt, welches im Rahmen des Episodeninstrumentes (bestehend aus dem Kalendarium und den Detailfragen) ergänzt und verändert wird.
+
+Ein einzelnes JSON-Objekt besteht dabei aus einer beliebigen Anzahl von Eigenschaftspaaren, die jeweils dem untenstehenden Muster folgen:
+
+`key: value`
+
+(Je nach Konvention kann auch von `name: value` oder anderen Ausdrücken gesprochen werden.)
+
+Zofar nutzt solche _key-value-Paare_, um jeweils eine Eigenschaft des Episoden-Objekts zu hinterlegen. Dies können klassische Befragungsvariablen sein, die innerhalb des Moduls erhoben werden:
+
+`{'var01': 'Antriebsmechaniker*in', 'var02': 'weiß ich nicht mehr', 'var03': '2345,67'}`
+
+Zur besseren Lesbarkeit brechen wir hier nach jedem vollständigen Paar um - hier der gleiche String wie oben, aber umgebrochen:
+```
+{
+    'var01': 'Antriebsmechaniker*in', 
+    'var02': 'weiß ich nicht mehr', 
+    'var03': '2345,67'
+}
+```
+
+
+Zudem benötigen wir systembedingt einige solche _key-value-Paare_, um die Funktionalitäten des Kalendariums zu ermöglichen, beispielsweise die folgenden: 
+
+```
+{
+    'id': 0,
+    'type': 'Slot2',
+    'color': 'red',
+    'slot': '3'
+}
+```
+
+(Zur Bedeutung der einzelnen _keys_ bitte unten in die Tabelle schauen.)
+
+
+Ein vollständiges Episoden-Objekt sieht daher so aus:
+
+```
+{
+    'id': 0,
+    'type': 'Slot2',
+    'color': 'red',
+    'slot': '3',
+    'var01': 'Antriebsmechaniker*in', 
+    'var02': 'weiß ich nicht mehr', 
+    'var03': '2345,67'
+
+}
+```
+
+Die Reihenfolge der Paare ist dabei kontingent, sie werden _nicht geordnet_ und auch _nicht in konsistenter Reihung_ angezeigt
+
+
+Ein komplettes JSON-Array mit zwei Episoden sieht so aus:
+```
+[
+    {
+        'id': 0,
+        'type': 'Slot2',
+        'color': 'red',
+        'slot': '3',
+        'var01': 'Antriebsmechaniker*in', 
+        'var02': 'weiß ich nicht mehr', 
+        'var03': '2345,67'
+    },
+    {
+        'id': 1,
+        'type': 'Slot3',
+        'color': 'blue',
+        'slot': '2',
+        'var01': 'Zerspanungsmechaniker*in', 
+        'var02': 'ziemlich gut', 
+        'var03': '4321,09'
+    }
+]
+```
+
+So sieht das obenstehende Array ohne ohne Einrückungen und Umbrüche aus:
+
+`[ { 'id': 0, 'type': 'Slot2', 'color': 'red', 'slot': '3', 'var01': 'Antriebsmechaniker*in', 'var02': 'weiß ich nicht mehr', 'var03': '2345,67' }, { 'id': 1, 'type': 'Slot3', 'color': 'blue', 'slot': '2', 'var01': 'Zerspanungsmechaniker*in', 'var02': 'ziemlich gut', 'var03': '4321,09' } ]`
+
+
+
+
+~Er besteht aus den einzelnen Objekten der Episoden und deren Eigenschaften, wie id,  Name, Typ, Beginn, Ende, Status sowie den zusätzlich erfragten  Episodendetails~
+
+
 
 ## JSON
 type | Gibt den Typ   einer Episode wieder, die aus dem Kalendarium definiert wird
