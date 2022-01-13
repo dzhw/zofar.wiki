@@ -13,7 +13,7 @@ Ein leeres Array besteht aus lediglich zwei eckigen Klammern:
 
 ## einzelnes JSON-Objekt / Episoden-Objekt
 
-Innerhalb des JSON-Arrays finden wir einzelne Einträge, welche wiederum bloße Zeichenketten sind. Diese Einträge werden jeweils von geschweiften Klammern eingrahmt:
+Innerhalb des JSON-Arrays finden wir einzelne Einträge, welche wiederum bloße Zeichenketten sind. Diese Einträge werden jeweils von geschweiften Klammern eingerahmt:
 
 `{hier ist ein einzelnes JSON-Objekt}`
 
