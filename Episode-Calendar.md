@@ -122,8 +122,6 @@ Steuerungsvariable | Beschreibung
 ## Hilfsvariablen - persistent
 Hilfsvariable | Beschreibung
 -- | --
-
-
 . | new: die Episode wurde erstellt, aber noch nicht als bearbeitet   definiert,
 . | done: die Episode wurde als abgeschlossen definiert
 . | updated: die Episode wurde verändert
