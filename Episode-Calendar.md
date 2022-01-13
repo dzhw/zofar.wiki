@@ -1,9 +1,23 @@
 # JSON-Objekt
+## JSON-Array
+
+(siehe auch: [json.org](https://www.json.org/json-en.html)
+
+Das JSON-Array ist der zentrale Speichercontainer der Episodendaten. Er besteht  aus den einzelnen Objekten der Episoden und deren Eigenschaften, wie id,  Name, Typ, Beginn, Ende, Status sowie den zusätzlich erfragten  Episodendetails
+
+## einzelnes JSON-Objekt / Episoden-Objekt
+
+Für jede  erstellte Episode wird ein JSON-Objekt erstellt, welches im Rahmen des Episodeninstrumentes (bestehend aus dem Kalendarium und den Detailfragen) ergänzt und verändert wird.
+
+## JSON
+type | Gibt den Typ   einer Episode wieder, die aus dem Kalendarium definiert wird
+state | Gibt den   Status einer Episode an:
 
 
 # Variablen
 
-## Steuerungsvariablen
+## Steuerungsvariablen - persistent
+episode_index | Ist der   Identifikator einer Episode; zählt von 0 und in der Reihenfolge der   Eintragung, spiegelt keine zeitliche Ordnung der Episode wieder
 Steuerungsvariable | Beschreibung
 -- | --
 
@@ -11,11 +25,8 @@ Steuerungsvariable | Beschreibung
 ## Hilfsvariablen - persistent
 Hilfsvariable | Beschreibung
 -- | --
-JSON-Array | Das   JSON-Array ist der zentrale Speichercontainer der Episodendaten. Er besteht   aus den einzelnen Objekten der Episoden und deren Eigenschaften, wie id,   Name, Typ, Beginn, Ende, Status sowie den zusätzlich erfragten   Episodendetails
-JSON-Objekt | Für jede   erstellte Episode wird ein JSON-Objekt erstellt, welches im Rahmen des   Episodeninstrumentes (bestehend aus dem Kalendarium und den Detailfragen)   ergänzt und verändert wird.
-episode_index | Ist der   Identifikator einer Episode; zählt von 0 und in der Reihenfolge der   Eintragung, spiegelt keine zeitliche Ordnung der Episode wieder
-type | Gibt den Typ   einer Episode wieder, die aus dem Kalendarium definiert wird
-state | Gibt den   Status einer Episode an:
+
+
 . | new: die Episode wurde erstellt, aber noch nicht als bearbeitet   definiert,
 . | done: die Episode wurde als abgeschlossen definiert
 . | updated: die Episode wurde verändert
