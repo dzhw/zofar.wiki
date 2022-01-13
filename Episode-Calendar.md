@@ -1,4 +1,15 @@
-Hilfsvariablen | Beschreibung
+# JSON-Objekt
+
+
+# Variablen
+
+## Steuerungsvariablen
+Steuerungsvariable | Beschreibung
+-- | --
+
+
+## Hilfsvariablen - persistent
+Hilfsvariable | Beschreibung
 -- | --
 JSON-Array | Das   JSON-Array ist der zentrale Speichercontainer der Episodendaten. Er besteht   aus den einzelnen Objekten der Episoden und deren Eigenschaften, wie id,   Name, Typ, Beginn, Ende, Status sowie den zusätzlich erfragten   Episodendetails
 JSON-Objekt | Für jede   erstellte Episode wird ein JSON-Objekt erstellt, welches im Rahmen des   Episodeninstrumentes (bestehend aus dem Kalendarium und den Detailfragen)   ergänzt und verändert wird.
@@ -24,12 +35,14 @@ v_endmonth | flüchtige Hilfsvariable für den Endmonat einer Episode
 v_endyear | flüchtige Hilfsvariable für das Endjahr einer Episode
 
 
+## Hilfsvariablen - flüchtig
+Hilfsvariable | Beschreibung
+--|---
+. | .
 
+# Zofar Functions for Episode Calendar
 
-## Zofar Functions for Episode Calendar
-
-
-### zofar.addOrReplaceJson
+## allgemeine Zofar Functions
 
 ### zofar.asInteger
 
@@ -38,6 +51,47 @@ v_endyear | flüchtige Hilfsvariable für das Endjahr einer Episode
 ### zofar.assign
 
 ### zofar.baseUrl
+
+### zofar.ifthenelse
+
+### zofar.isMissing
+
+### zofar.isMobile
+
+### zofar.labelOf
+
+### zofar.list
+
+### zofar.log
+
+### zofar.map
+
+### zofar.nothing
+
+### zofar.randomOf
+
+### zofar.resetVars
+
+
+### zofar.toInteger
+
+### zofar.urlencode
+
+### zofar.userAgent
+
+### zofar.valueOf
+
+
+
+
+## Zofar functions für JSON
+
+### zofar.addOrReplaceJson
+
+### zofar.isEpisodesComplete
+
+### zofar.jsonArr2str
+
 
 ### zofar.defrac
 
@@ -49,35 +103,9 @@ v_endyear | flüchtige Hilfsvariable für das Endjahr einer Episode
 
 ### zofar.getJsonProperties
 
-### zofar.getMonth
-
-### zofar.getMonthFromStamp
-
 ### zofar.getOrCreateJson
 
-### zofar.getTimeStamp
-
-### zofar.getYearFromStamp
-
 ### zofar.hasEpisodes
-
-### zofar.ifthenelse
-
-### zofar.isEpisodesComplete
-
-### zofar.isMissing
-
-### zofar.isMobile
-
-### zofar.jsonArr2str
-
-### zofar.labelOf
-
-### zofar.list
-
-### zofar.log
-
-### zofar.map
 
 ### zofar.maxEpisodeID
 
@@ -85,30 +113,29 @@ v_endyear | flüchtige Hilfsvariable für das Endjahr einer Episode
 
 ### zofar.nextEpisodeIndex
 
-### zofar.nothing
-
-### zofar.randomOf
-
-### zofar.resetVars
-
 ### zofar.setJsonPropert
 
 ### zofar.setJsonProperties
+
+### zofar.splitEpisode
+
+### zofar.str2jsonArr
+
+
+
+
+## Zofar functions für Zeitstempel
+
+### zofar.getMonth
+
+### zofar.getMonthFromStamp
+
+### zofar.getTimeStamp
+
+### zofar.getYearFromStamp
 
 ### zofar.setMonthToStamp
 
 ### zofar.setVariableValue
 
 ### zofar.setYearToStamp
-
-### zofar.splitEpisode
-
-### zofar.str2jsonArr
-
-### zofar.toInteger
-
-### zofar.urlencode
-
-### zofar.userAgent
-
-### zofar.valueOf
