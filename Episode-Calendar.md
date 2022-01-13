@@ -28,4 +28,87 @@ v_endyear | flüchtige Hilfsvariable für das Endjahr einer Episode
 
 ## Zofar Functions for Episode Calendar
 
-### isEpisodesComplete
+
+### zofar.addOrReplaceJson
+
+### zofar.asInteger
+
+### zofar.asNumber
+
+### zofar.assign
+
+### zofar.baseUrl
+
+### zofar.defrac
+
+### zofar.frac
+
+### zofar.getFromMap
+
+### zofar.getJsonPropert
+
+### zofar.getJsonProperties
+
+### zofar.getMonth
+
+### zofar.getMonthFromStamp
+
+### zofar.getOrCreateJson
+
+### zofar.getTimeStamp
+
+### zofar.getYearFromStamp
+
+### zofar.hasEpisodes
+
+### zofar.ifthenelse
+
+### zofar.isEpisodesComplete
+
+### zofar.isMissing
+
+### zofar.isMobile
+
+### zofar.jsonArr2str
+
+### zofar.labelOf
+
+### zofar.list
+
+### zofar.log
+
+### zofar.map
+
+### zofar.maxEpisodeID
+
+### zofar.mergeEpisodes
+
+### zofar.nextEpisodeIndex
+
+### zofar.nothing
+
+### zofar.randomOf
+
+### zofar.resetVars
+
+### zofar.setJsonPropert
+
+### zofar.setJsonProperties
+
+### zofar.setMonthToStamp
+
+### zofar.setVariableValue
+
+### zofar.setYearToStamp
+
+### zofar.splitEpisode
+
+### zofar.str2jsonArr
+
+### zofar.toInteger
+
+### zofar.urlencode
+
+### zofar.userAgent
+
+### zofar.valueOf
