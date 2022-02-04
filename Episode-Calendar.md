@@ -205,7 +205,7 @@ Hilfsvariable | Beschreibung
 
 ### zofar.getFromMap
 
-### zofar.getJsonPropert
+### zofar.getJsonProperty
 
 ### zofar.getJsonProperties
 
@@ -219,7 +219,7 @@ Hilfsvariable | Beschreibung
 
 ### zofar.nextEpisodeIndex
 
-### zofar.setJsonPropert
+### zofar.setJsonProperty
 
 ### zofar.setJsonProperties
 
